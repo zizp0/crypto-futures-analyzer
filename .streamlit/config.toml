@@ -1,0 +1,20 @@
+# Оформление сайта: тёмная тема в тон графику.
+# Файл читается Streamlit, когда приложение запущено из этой папки.
+
+[theme]
+base = "dark"
+primaryColor = "#26a69a"
+backgroundColor = "#0e1117"
+secondaryBackgroundColor = "#161b22"
+textColor = "#e6edf3"
+font = "sans serif"
+
+[server]
+# удобно для правок в VS Code: сохранил файл — сайт сам перезапустил расчёт
+runOnSave = true
+# слушать все сетевые интерфейсы, а не только localhost — чтобы сайт был виден
+# с телефона в той же Wi-Fi сети по адресу http://<IP компьютера>:8501
+address = "0.0.0.0"
+
+[browser]
+gatherUsageStats = false
