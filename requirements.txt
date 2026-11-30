@@ -1,0 +1,18 @@
+# Зависимости Crypto Futures Analyzer.
+#
+# Установка (обычно это делает START.bat сам):
+#     python -m venv .venv
+#     .venv\Scripts\activate          (Windows)
+#     pip install -r requirements.txt
+#
+# Проверено на версиях:
+#     streamlit 1.65.0, ccxt 4.5.85, plotly 7.1.0, pandas 3.0.6, numpy 2.5.3
+
+streamlit>=1.40
+ccxt>=4.4
+plotly>=5.24
+pandas>=2.2
+numpy>=1.26
+python-dotenv>=1.0
+requests>=2.31
+Pillow>=10.0
