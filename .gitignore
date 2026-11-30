@@ -1,0 +1,14 @@
+# окружение и кэш
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+# секреты и личные данные
+*.env
+!*.env.example
+trades.json
+trades.backup_*.json
+daily_scan.log
+backup/
+.vscode/
